@@ -6,14 +6,14 @@ keywords: [contributing, development, testing, pull requests, open source]
 
 # Contributing
 
-MEV-Boost is open-source software maintained by [Flashbots](https://www.flashbots.net/). Contributions are welcome from the community.
+MEV-Boost is open-source software maintained by the [PBS Foundation](https://github.com/PBS-Foundation/mev-boost). Contributions are welcome from the community.
 
 ## Quick Links
 
-- [GitHub Repository](https://github.com/flashbots/mev-boost)
-- [Open Issues](https://github.com/flashbots/mev-boost/issues)
-- [CONTRIBUTING.md](https://github.com/flashbots/mev-boost/blob/develop/CONTRIBUTING.md)
-- [Code of Conduct](https://github.com/flashbots/mev-boost/blob/develop/CODE_OF_CONDUCT.md)
+- [GitHub Repository](https://github.com/PBS-Foundation/mev-boost)
+- [Open Issues](https://github.com/PBS-Foundation/mev-boost/issues)
+- [CONTRIBUTING.md](https://github.com/PBS-Foundation/mev-boost/blob/develop/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/PBS-Foundation/mev-boost/blob/develop/CODE_OF_CONDUCT.md)
 
 ## Development Setup
 
@@ -26,7 +26,7 @@ MEV-Boost is open-source software maintained by [Flashbots](https://www.flashbot
 ### Clone and Build
 
 ```bash
-git clone https://github.com/flashbots/mev-boost.git
+git clone https://github.com/PBS-Foundation/mev-boost.git
 cd mev-boost
 make build
 ```
@@ -66,7 +66,7 @@ make run
 
 ## Reporting Issues
 
-- **Bug reports** — Open a [GitHub Issue](https://github.com/flashbots/mev-boost/issues/new) with logs, configuration details, and steps to reproduce.
+- **Bug reports** — Open a [GitHub Issue](https://github.com/PBS-Foundation/mev-boost/issues/new) with logs, configuration details, and steps to reproduce.
 - **Security vulnerabilities** — Do **not** open a public issue. Email **security@flashbots.net** instead. See [Security & Bug Bounty](./security) for bounty details.
 - **Feature requests** — Open a GitHub Issue or start a discussion on the [Flashbots Forum](https://collective.flashbots.net/).
 

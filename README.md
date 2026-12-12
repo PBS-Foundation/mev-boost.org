@@ -1,12 +1,12 @@
 # MEV-Boost Documentation
 
-The official documentation site for [MEV-Boost](https://github.com/flashbots/mev-boost), the open-source middleware for Ethereum validators to access a competitive block-building market via proposer-builder separation (PBS).
+The official documentation site for [MEV-Boost](https://github.com/PBS-Foundation/mev-boost), the open-source middleware for Ethereum validators to access a competitive block-building market via proposer-builder separation (PBS).
 
 ## 🚀 Quick Links
 
 - **Live Site**: [https://mev-boost.org](https://mev-boost.org)
-- **MEV-Boost Repository**: [github.com/flashbots/mev-boost](https://github.com/flashbots/mev-boost)
-- **Docker Images**: [hub.docker.com/r/flashbots/mev-boost](https://hub.docker.com/r/flashbots/mev-boost)
+- **MEV-Boost Repository**: [github.com/PBS-Foundation/mev-boost](https://github.com/PBS-Foundation/mev-boost)
+- **Docker Images**: [flashbots/mev-boost](https://hub.docker.com/r/flashbots/mev-boost) through v1.12. Releases from now onward are published to [pbsfndn/mev-boost](https://hub.docker.com/r/pbsfndn/mev-boost) and `ghcr.io/pbs-foundation/mev-boost`.
 
 ## 🛠️ Tech Stack
 

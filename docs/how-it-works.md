@@ -14,7 +14,7 @@ Proposer/block-builder separation (PBS) was initially proposed by Ethereum resea
 
 In the future, [proposer/builder separation](https://ethresear.ch/t/two-slot-proposer-builder-separation/10980) will be enshrined in the Ethereum protocol itself to further harden its trust model.
 
-Read more in [Why run MEV-Boost?](https://writings.flashbots.net/writings/why-run-mevboost/) and in the [Frequently Asked Questions](https://github.com/flashbots/mev-boost/wiki/Frequently-Asked-Questions).
+Read more in [Why run MEV-Boost?](https://writings.flashbots.net/writings/why-run-mevboost/) and in the [Frequently Asked Questions](https://github.com/PBS-Foundation/mev-boost/wiki/Frequently-Asked-Questions).
 
 ## What is MEV-Boost?
 
@@ -85,8 +85,8 @@ sequenceDiagram
 MEV-Boost is a piece of software that any PoS Ethereum node operator (including solo validators) can run as part of their Beacon Client software. It is compatible with any Ethereum consensus client.
 
 See also:
-- [MEV-Boost Docker images](https://hub.docker.com/r/flashbots/mev-boost)
-- [MEV-Boost Wiki](https://github.com/flashbots/mev-boost/wiki)
+- [MEV-Boost Docker images](https://hub.docker.com/r/flashbots/mev-boost) through v1.12. Newer images are published at [pbsfndn/mev-boost](https://hub.docker.com/r/pbsfndn/mev-boost).
+- [MEV-Boost Wiki](https://github.com/PBS-Foundation/mev-boost/wiki)
 - [Builder API Specification](https://ethereum.github.io/builder-specs)
 
 ## Security

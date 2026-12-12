@@ -23,7 +23,7 @@ Flashbots maintains an active bug bounty program for MEV-Boost. If you discover 
 
 The bug bounty covers:
 
-- [mev-boost](https://github.com/flashbots/mev-boost) — The MEV-Boost middleware itself.
+- [mev-boost](https://github.com/PBS-Foundation/mev-boost) — The MEV-Boost middleware itself.
 - [go-boost-utils](https://github.com/flashbots/go-boost-utils) — Shared utility library used by MEV-Boost.
 
 ### How to Report
@@ -37,18 +37,18 @@ The bug bounty covers:
 3. You will receive an acknowledgment within 48 hours.
 4. Flashbots will work with you to understand, validate, and fix the issue.
 
-See the full [SECURITY.md](https://github.com/flashbots/mev-boost/blob/develop/SECURITY.md) for complete details and terms.
+See the full [SECURITY.md](https://github.com/PBS-Foundation/mev-boost/blob/develop/SECURITY.md) for complete details and terms.
 
 ## Security Audit
 
 **Auditor**: [lotusbumi](https://github.com/lotusbumi)
 **Date**: 2022-06-20
 
-A security assessment of MEV-Boost was conducted for the Flashbots Collective. The full report is available on [GitHub](https://github.com/flashbots/mev-boost/blob/develop/docs/audit-20220620.md).
+A security assessment of MEV-Boost was conducted for the Flashbots Collective. The full report is available on [GitHub](https://github.com/PBS-Foundation/mev-boost/blob/develop/docs/audit-20220620.md).
 
 ### System Overview
 
-[MEV-Boost](https://github.com/flashbots/mev-boost) allows out-of-protocol proposer/builder separation on PoS Ethereum. The system consists of several actors:
+[MEV-Boost](https://github.com/PBS-Foundation/mev-boost) allows out-of-protocol proposer/builder separation on PoS Ethereum. The system consists of several actors:
 
 - **Builders** — Receive bundles from searchers and construct blocks. They send block headers with bid values to relays. If their bid is selected, they unblind the block contents.
 - **Relays** — Store registered validators and receive builder bids to make them available to validators.
@@ -92,22 +92,22 @@ The `VerifySignature` function in `go-boost-utils` called the upstream `blst` li
 
 A malicious relay could exploit HTTP redirects to trigger requests to internal services accessible from the MEV-Boost host.
 
-**Status**: Fixed in [PR#205](https://github.com/flashbots/mev-boost/pull/205).
+**Status**: Fixed in [PR#205](https://github.com/PBS-Foundation/mev-boost/pull/205).
 
 ### Low: Denial of service via server timeouts
 
 Default `http.Server` timeout configuration and `MaxHeaderBytes` values allowed resource exhaustion through large header requests.
 
-**Status**: Fixed in [PR#210](https://github.com/flashbots/mev-boost/pull/210).
+**Status**: Fixed in [PR#210](https://github.com/PBS-Foundation/mev-boost/pull/210).
 
 ### Low: Client timeout can be set to insecure values
 
 Setting the client timeout to `0` disables it entirely, allowing a malicious relay to stall communication indefinitely — critical during block proposal when the proposer boost window is ~4 seconds.
 
-**Status**: Fixed in [PR#210](https://github.com/flashbots/mev-boost/pull/210).
+**Status**: Fixed in [PR#210](https://github.com/PBS-Foundation/mev-boost/pull/210).
 
 ### Low: JSON Decoder allows extra information in memory
 
 Request payloads were processed without `DisallowUnknownFields`, allowing extra data to be loaded into memory.
 
-**Status**: Fixed in [PR#211](https://github.com/flashbots/mev-boost/pull/211).
+**Status**: Fixed in [PR#211](https://github.com/PBS-Foundation/mev-boost/pull/211).

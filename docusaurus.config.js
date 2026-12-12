@@ -111,7 +111,7 @@ const config = {
             label: 'Docs',
           },
           {
-            href: 'https://github.com/flashbots/mev-boost',
+            href: 'https://github.com/PBS-Foundation/mev-boost',
             label: 'GitHub',
             position: 'right',
           },
@@ -158,7 +158,7 @@ const config = {
               },
               {
                 label: 'GitHub',
-                href: 'https://github.com/flashbots/mev-boost',
+                href: 'https://github.com/PBS-Foundation/mev-boost',
               },
             ],
           },

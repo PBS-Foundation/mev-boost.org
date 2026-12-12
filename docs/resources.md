@@ -40,13 +40,13 @@ keywords: [resources, links, community, dashboards, specifications, guides]
 
 - [Flashbots Forum](https://collective.flashbots.net/)
 - [Flashbots Discord](https://discord.com/invite/3TjWjBerRb)
-- [MEV-Boost GitHub Issues](https://github.com/flashbots/mev-boost/issues)
-- [MEV-Boost Wiki](https://github.com/flashbots/mev-boost/wiki)
+- [MEV-Boost GitHub Issues](https://github.com/PBS-Foundation/mev-boost/issues)
+- [MEV-Boost Wiki](https://github.com/PBS-Foundation/mev-boost/wiki)
 
 ## Contributing
 
-- [CONTRIBUTING guide](https://github.com/flashbots/mev-boost/blob/develop/CONTRIBUTING.md)
-- [Code of Conduct](https://github.com/flashbots/mev-boost/blob/develop/CODE_OF_CONDUCT.md)
+- [CONTRIBUTING guide](https://github.com/PBS-Foundation/mev-boost/blob/develop/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/PBS-Foundation/mev-boost/blob/develop/CODE_OF_CONDUCT.md)
 
 ## Assets
 

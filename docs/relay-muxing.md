@@ -153,5 +153,5 @@ When the config file changes, MEV-Boost reloads the mux group definitions, relay
 ## Further Reading
 
 - [Timing Games](./timing-games) — Configure per-relay timing game parameters within mux groups.
-- [Full example config file](https://github.com/flashbots/mev-boost/blob/develop/config.example.yaml)
+- [Full example config file](https://github.com/PBS-Foundation/mev-boost/blob/develop/config.example.yaml)
 - [v1.12 Release Notes](./releases#v112) — Original release introducing relay muxing.
