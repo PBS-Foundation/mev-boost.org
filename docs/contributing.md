@@ -6,7 +6,7 @@ keywords: [contributing, development, testing, pull requests, open source]
 
 # Contributing
 
-MEV-Boost is open-source software maintained by the [PBS Foundation](https://github.com/PBS-Foundation/mev-boost). Contributions are welcome from the community.
+MEV-Boost is open-source software maintained by the [PBS Foundation](https://pbs.foundation). Contributions are welcome from the community.
 
 ## Quick Links
 
