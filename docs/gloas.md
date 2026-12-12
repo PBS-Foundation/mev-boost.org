@@ -7,7 +7,7 @@ keywords: [gloas, epbs, enshrined pbs, glamsterdam, auth data, execution payload
 # Gloas (ePBS)
 
 :::info
-Gloas support is added in [flashbots/mev-boost#914](https://github.com/flashbots/mev-boost/pull/914) and is not in a release yet. Until you run a build that includes it, MEV-Boost serves only the pre-Gloas builder API.
+Gloas support is in [v1.13-alpha1](https://github.com/PBS-Foundation/mev-boost/releases/tag/v1.13-alpha1) ([#914](https://github.com/PBS-Foundation/mev-boost/pull/914)). This alpha is for the Hoodi testnet. Do not run it on mainnet. On any other build, MEV-Boost serves only the pre-Gloas builder API.
 :::
 
 The Gloas fork enshrines proposer-builder separation (ePBS) in the protocol. A proposer no longer asks for a blinded header and then the full payload. It commits to a builder's **signed execution payload bid** in its beacon block, and the builder whose bid won reveals the payload afterwards.
@@ -227,4 +227,5 @@ With `-metrics`, Gloas requests are counted in the same metrics as the pre-Gloas
 
 - [Builder specs, Gloas](https://github.com/ethereum/builder-specs/tree/main/specs/gloas) — the bid, preferences and beacon block endpoints, and the default `auth_data`.
 - [Consensus specs, Gloas](https://github.com/ethereum/consensus-specs/tree/master/specs/gloas) — the protocol changes behind ePBS.
-- [flashbots/mev-boost#914](https://github.com/flashbots/mev-boost/pull/914) — the MEV-Boost implementation.
+- [v1.13-alpha1](https://github.com/PBS-Foundation/mev-boost/releases/tag/v1.13-alpha1) — the Hoodi alpha that includes Gloas support.
+- [#914](https://github.com/PBS-Foundation/mev-boost/pull/914) — the MEV-Boost implementation.
