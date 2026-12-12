@@ -154,5 +154,5 @@ See [Gloas (ePBS)](./gloas#deadlines-and-timing-games).
 
 ## Further Reading
 
-- [Full example config file](https://github.com/flashbots/mev-boost/blob/develop/config.example.yaml)
-- [Timing Games source code](https://github.com/flashbots/mev-boost/blob/develop/docs/timing-games.md)
+- [Full example config file](https://github.com/PBS-Foundation/mev-boost/blob/develop/config.example.yaml)
+- [Timing Games source code](https://github.com/PBS-Foundation/mev-boost/blob/develop/docs/timing-games.md)

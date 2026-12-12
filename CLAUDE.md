@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Documentation site for [MEV-Boost](https://github.com/flashbots/mev-boost), the open-source middleware for Ethereum validators to access a competitive block-building market via proposer-builder separation (PBS). The live site is at https://mev-boost.org.
+Documentation site for [MEV-Boost](https://github.com/PBS-Foundation/mev-boost), the open-source middleware for Ethereum validators to access a competitive block-building market via proposer-builder separation (PBS). The live site is at https://mev-boost.org.
 
 ## Tech Stack
 

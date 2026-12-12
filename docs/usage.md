@@ -14,7 +14,7 @@ Aside from running MEV-Boost on your local network, you must configure:
 - **Individual validators** to configure a preferred relay selection. Validators should take precautions to only connect to trusted relays. Read more about [the role of relays](https://docs.flashbots.net/flashbots-mev-boost/relay).
 
 :::note
-The documentation here reflects the latest state of the `main` branch, which may have CLI flags or functionality not present in the latest release. Please refer to the [specific release documentation](https://github.com/flashbots/mev-boost/releases) for available command line flags.
+The documentation here reflects the latest state of the `main` branch, which may have CLI flags or functionality not present in the latest release. Please refer to the [specific release documentation](https://github.com/PBS-Foundation/mev-boost/releases) for available command line flags.
 :::
 
 ## Network Flags
@@ -160,7 +160,7 @@ See [Gloas (ePBS)](./gloas) for the full setup.
 
 ## test-cli
 
-`test-cli` is a utility to execute all proposer requests against MEV-Boost + relay. See the [test-cli README](https://github.com/flashbots/mev-boost/blob/develop/cmd/test-cli/README.md).
+`test-cli` is a utility to execute all proposer requests against MEV-Boost + relay. See the [test-cli README](https://github.com/PBS-Foundation/mev-boost/blob/develop/cmd/test-cli/README.md).
 
 ## Verifying Your Setup
 
@@ -197,4 +197,4 @@ From the Gloas fork, each client also needs builder entries in its validator cli
 | **Prysm**        | [Prysm MEV-Boost docs](https://prysm.offchainlabs.com/docs/advanced/builder) |
 | **Teku**         | [Teku MEV-Boost docs](https://docs.teku.consensys.io/how-to/configure/builder-network) |
 
-For detailed testing instructions, see the [MEV-Boost testing wiki](https://github.com/flashbots/mev-boost/wiki/Testing).
+For detailed testing instructions, see the [MEV-Boost testing wiki](https://github.com/PBS-Foundation/mev-boost/wiki/Testing).

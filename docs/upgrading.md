@@ -8,7 +8,7 @@ keywords: [upgrade, migration, update, hard fork, network upgrade, version]
 
 ## Before You Upgrade
 
-1. **Check the [release notes](https://github.com/flashbots/mev-boost/releases)** for breaking changes or new requirements.
+1. **Check the [release notes](https://github.com/PBS-Foundation/mev-boost/releases)** for breaking changes or new requirements.
 2. **Back up your configuration** — especially systemd service files and YAML config files.
 3. **Plan for brief downtime** — your validator will fall back to local block building while MEV-Boost restarts.
 
@@ -18,7 +18,7 @@ keywords: [upgrade, migration, update, hard fork, network upgrade, version]
 
 ```bash
 # Download the latest release
-curl -L https://github.com/flashbots/mev-boost/releases/latest/download/mev-boost_linux_amd64 -o mev-boost
+curl -L https://github.com/PBS-Foundation/mev-boost/releases/latest/download/mev-boost_linux_amd64 -o mev-boost
 
 # Make it executable
 chmod +x mev-boost
@@ -42,6 +42,8 @@ sudo systemctl restart mev-boost
 ```
 
 ### Docker
+
+Images through v1.12 use `flashbots/mev-boost`. Releases from now onward are published as `pbsfndn/mev-boost` and `ghcr.io/pbs-foundation/mev-boost`.
 
 ```bash
 docker pull flashbots/mev-boost:latest
@@ -80,6 +82,15 @@ Gloas support ([flashbots/mev-boost#914](https://github.com/flashbots/mev-boost/
 See [Gloas (ePBS)](./gloas) for the full setup.
 
 ## Version History and Migration Notes
+
+### v1.12 to v1.13-alpha1
+
+**Alpha for Hoodi / Glamsterdam. Not for mainnet.**
+
+- Pre-release for the Hoodi testnet. Do not run it on mainnet.
+- Adds Gloas (ePBS) builder API support. Legacy endpoints are unchanged.
+- Published by the PBS Foundation: [v1.13-alpha1](https://github.com/PBS-Foundation/mev-boost/releases/tag/v1.13-alpha1). See [release notes](./releases#v113-alpha1).
+- Docker images: `pbsfndn/mev-boost:1.13a1` and `ghcr.io/pbs-foundation/mev-boost:1.13a1`.
 
 ### v1.11 to v1.12
 
@@ -143,7 +154,7 @@ If an upgrade causes issues, you can roll back to the previous version:
 
 ```bash
 # If using binaries, replace with the previous version
-curl -L https://github.com/flashbots/mev-boost/releases/download/v1.11/mev-boost_linux_amd64 -o mev-boost
+curl -L https://github.com/PBS-Foundation/mev-boost/releases/download/v1.11/mev-boost_linux_amd64 -o mev-boost
 chmod +x mev-boost
 sudo systemctl restart mev-boost
 

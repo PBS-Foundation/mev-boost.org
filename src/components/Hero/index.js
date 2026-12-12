@@ -44,7 +44,7 @@ export default function Hero() {
           </a>
           <a
             className="button button--outline button--primary button--lg"
-            href="https://github.com/flashbots/mev-boost"
+            href="https://github.com/PBS-Foundation/mev-boost"
           >
             GitHub
           </a>

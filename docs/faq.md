@@ -18,7 +18,7 @@ Running MEV-Boost allows validators to maximize their staking rewards by outsour
 
 ### Is MEV-Boost safe to run?
 
-MEV-Boost has been [audited](https://github.com/flashbots/mev-boost/blob/develop/docs/audit-20220620.md) and is open source. However, as with any software, validators should:
+MEV-Boost has been [audited](https://github.com/PBS-Foundation/mev-boost/blob/develop/docs/audit-20220620.md) and is open source. However, as with any software, validators should:
 
 - Only connect to **trusted relays**
 - Keep MEV-Boost **up to date** with the latest releases
@@ -68,4 +68,4 @@ See the [Flashbots Block Builders documentation](https://docs.flashbots.net/flas
 
 This world is confusing, but we are in this together ⚡
 
-If you have additional questions, please ask on the [Forum](https://collective.flashbots.net/), [GitHub](https://github.com/flashbots/mev-boost/issues), or [Discord](https://discord.com/invite/3TjWjBerRb)!
+If you have additional questions, please ask on the [Forum](https://collective.flashbots.net/), [GitHub](https://github.com/PBS-Foundation/mev-boost/issues), or [Discord](https://discord.com/invite/3TjWjBerRb)!

@@ -18,7 +18,7 @@ See also [Rémy Roy's guide](https://github.com/eth-educators/ethstaker-guides/b
 
 Each release includes binaries for Linux, Windows and macOS. You can find the latest release at:
 
-**[https://github.com/flashbots/mev-boost/releases](https://github.com/flashbots/mev-boost/releases)**
+**[https://github.com/PBS-Foundation/mev-boost/releases](https://github.com/PBS-Foundation/mev-boost/releases)**
 
 1. Download the binary for your platform from the latest release
 2. Make it executable: `chmod +x mev-boost`
@@ -35,6 +35,8 @@ Requires [Go 1.18+](https://go.dev/doc/install).
 
 **Option A: `go install`**
 
+The repository is [PBS-Foundation/mev-boost](https://github.com/PBS-Foundation/mev-boost). The Go module path is still `github.com/flashbots/mev-boost`.
+
 ```bash
 go install github.com/flashbots/mev-boost@latest
 mev-boost -help
@@ -43,7 +45,7 @@ mev-boost -help
 **Option B: Clone and Build**
 
 ```bash
-git clone https://github.com/flashbots/mev-boost.git
+git clone https://github.com/PBS-Foundation/mev-boost.git
 cd mev-boost
 
 # Use the stable branch (always the latest released version)
@@ -62,7 +64,7 @@ make build
 </TabItem>
 <TabItem value="docker" label="Docker">
 
-MEV-Boost Docker images are maintained at [hub.docker.com/r/flashbots/mev-boost](https://hub.docker.com/r/flashbots/mev-boost).
+Images through v1.12 are at [hub.docker.com/r/flashbots/mev-boost](https://hub.docker.com/r/flashbots/mev-boost). Releases from now onward are published to [pbsfndn/mev-boost](https://hub.docker.com/r/pbsfndn/mev-boost) and `ghcr.io/pbs-foundation/mev-boost`.
 
 1. [Install Docker Engine](https://docs.docker.com/engine/install/)
 2. Pull and run the latest image:

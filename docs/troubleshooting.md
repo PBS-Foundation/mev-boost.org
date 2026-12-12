@@ -214,7 +214,7 @@ MEV-Boost must be updated before Ethereum network upgrades (hard forks). Running
 | Fusaka          | v1.10           |
 | Pectra          | v1.9            |
 
-Always check the [releases page](https://github.com/flashbots/mev-boost/releases) before a scheduled upgrade.
+Always check the [releases page](https://github.com/PBS-Foundation/mev-boost/releases) before a scheduled upgrade.
 
 ### Checking your version
 
@@ -293,7 +293,7 @@ Look at the exit code. Common issues:
 
 If your issue isn't covered here:
 
-1. Search existing [GitHub Issues](https://github.com/flashbots/mev-boost/issues)
+1. Search existing [GitHub Issues](https://github.com/PBS-Foundation/mev-boost/issues)
 2. Ask on the [Flashbots Forum](https://collective.flashbots.net/)
 3. Join the [Flashbots Discord](https://discord.com/invite/3TjWjBerRb)
-4. Open a [new GitHub Issue](https://github.com/flashbots/mev-boost/issues/new) with logs and configuration details
+4. Open a [new GitHub Issue](https://github.com/PBS-Foundation/mev-boost/issues/new) with logs and configuration details
